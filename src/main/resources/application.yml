@@ -1,0 +1,19 @@
+spring:
+  profiles:
+    active: dev
+
+
+logging:
+  level:
+    com:
+      Learning:
+        JournalApplication: Debug
+
+
+Weather:
+  api:
+    key: b02d7de4e81e04f404702f568fd7c5f1
+
+jwt:
+    secret: VGhpc0lzTXlTZWNyZXRLZXlGb3JKV1QxMjM0NTY3ODkw
+    expiration: 3600000

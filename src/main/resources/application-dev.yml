@@ -1,0 +1,41 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb+srv://piyushkumar_db_user:Piyush123@cluster0.n3jectn.mongodb.net/journaldb?retryWrites=true&w=majority
+      database: journaldb
+      auto-index-creation: true
+
+  redis:
+    host: localhost
+    port: 6379
+
+
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: demo.psccs@gmail.com
+    password: lhoarrnsupvizqzx
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+
+
+
+
+  kafka:
+    bootstrap-servers: localhost:9092
+
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
+
+    consumer:
+      group-id: journal-group
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
