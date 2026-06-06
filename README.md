@@ -407,13 +407,6 @@ spring:
 - [SpringDoc OpenAPI](https://springdoc.org/)
 - [JWT JJWT](https://github.com/jwtk/jjwt)
 
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see LICENSE file for details.
-
----
 
 ## 👥 Contributing
 
